@@ -1,6 +1,6 @@
 # E_Commerce sales (download pipeline.pdf)
 E_commerce_sales Dataset is a combination of 8 tables name as 
-
+link- https://github.com/ratnapriya0517/E-Commerce
 1) Customers_table 2) Orders_table 3) Products_table 4)Category_table 5) OrderDetails_table 6)Shippers_table 7)Payments_table 8)Supplier_table
 
 
