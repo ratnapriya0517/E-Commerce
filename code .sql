@@ -1,6 +1,7 @@
 --- After Uploading the file from the drive taking a glance of table
 
 USE E_COMMERCE;
+
 	SELECT * FROM Customers;
 	SELECT * FROM Orders;
 	SELECT * FROM Products;
