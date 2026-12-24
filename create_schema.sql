@@ -1,4 +1,5 @@
 CREATE TABLE [Suppliers] (
+  
   [SupplierID] integer PRIMARY KEY,
   [CompanyName] nvarchar(255),
   [Address] nvarchar(255),
